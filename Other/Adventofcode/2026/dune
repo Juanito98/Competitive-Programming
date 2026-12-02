@@ -1,6 +1,6 @@
 (library
  (name adventofcode_2026)
- (libraries core utils)
+ (libraries core core_kernel.composition_infix utils)
  (inline_tests)
  (preprocess
   (pps ppx_jane ppx_expect)))
