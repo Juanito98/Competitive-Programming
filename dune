@@ -2,7 +2,7 @@
  (name main)
  (public_name main)
  (promote (until-clean))
- (libraries codeforces adventofcode_2025 egoi_2025)
+ (libraries codeforces adventofcode_2026)
  (preprocess
   (pps ppx_jane)))
 
