@@ -1,6 +1,6 @@
 open Core
 
-let is_hashtag_char = Char.equal (Char.of_string "#")
+let is_hashtag_char = Char.equal '#'
 
 let dimensions mat =
   let n = Array.length mat in

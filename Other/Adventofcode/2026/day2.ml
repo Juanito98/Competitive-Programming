@@ -28,9 +28,7 @@ let%expect_test "cost" =
      (y ((b 2) (g 1) (o 5) (r 4) (v 3) (y 6)))) |}]
 
 let part1 =
-  List.fold
-    ~init:(Char.of_string "r", 0)
-    ~f:(fun (p, acc) c ->
+  List.fold ~init:('r', 0) ~f:(fun (p, acc) c ->
       let cost =
         let cost = Map.find_exn (force cost) p in
         Map.find_exn cost c
